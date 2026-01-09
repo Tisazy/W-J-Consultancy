@@ -1,0 +1,49 @@
+<!-- Litmus Capital Investments — vector logo (hands + leaf icon with two-line wordmark)
+     Colors:
+     - Gold: #F2B22B
+     - Maroon (wordmark): #6F1730
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 180" width="900" height="180" role="img" aria-label="Litmus Capital Investments logo">
+  <title>Litmus Capital Investments</title>
+
+  <!-- Define colors -->
+  <defs>
+    <style>
+      .gold { fill: #F2B22B; }
+      .maroon { fill: #6F1730; }
+      .accent-stroke { stroke: rgba(0,0,0,0.06); stroke-width: 2; }
+      /* Use system fonts for best cross-platform match; fallbacks provided */
+      .wordmark { font-family: Georgia, "Times New Roman", serif; font-weight: 500; }
+      .wordmark-small { font-family: Georgia, "Times New Roman", serif; font-weight: 500; }
+    </style>
+  </defs>
+
+  <!-- Left: stylised hands + leaf icon -->
+  <g transform="translate(22,18)" aria-hidden="true">
+    <!-- Hands (simplified, geometric, with rounded corners) -->
+    <!-- Left hand -->
+    <path class="gold accent-stroke" d="M48 90c0-6 0-36 0-36 0-7 6-12 13-12 7 0 13 5 13 12v36l-26 0z" />
+    <!-- Right hand (mirrored) -->
+    <path class="gold accent-stroke" d="M162 90c0-6 0-36 0-36 0-7-6-12-13-12-7 0-13 5-13 12v36l26 0z" />
+    <!-- Lower palms -->
+    <path class="gold accent-stroke" d="M46 106c4 12 18 28 40 28 22 0 36-16 40-28l-80 0z" />
+
+    <!-- Leaf stems and leaves -->
+    <g transform="translate(60,18)">
+      <!-- central leaf -->
+      <path class="gold accent-stroke" d="M28 10 C10 10, 6 36, 28 46 C54 36, 50 10, 28 10 Z" />
+      <!-- left small leaf -->
+      <path class="gold accent-stroke" d="M8 28 C-6 26, -4 40, 8 44 C16 40, 18 30, 8 28 Z" />
+      <!-- right small leaf -->
+      <path class="gold accent-stroke" d="M48 28 C64 26, 62 40, 48 44 C40 40, 38 30, 48 28 Z" />
+      <!-- stem -->
+      <path class="gold accent-stroke" d="M28 46 L28 68" stroke="#E09E1F" stroke-width="4" fill="none" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- Right: two-line wordmark -->
+  <g transform="translate(260,34)" aria-hidden="false" role="text">
+    <text x="0" y="42" class="wordmark maroon" font-size="64">Litmus Capital</text>
+    <text x="0" y="112" class="wordmark-small maroon" font-size="64">Investments</text>
+  </g>
+</svg>
